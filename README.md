@@ -65,3 +65,8 @@ multi-cancer-image-classification/
 ├── .gitignore
 ├── passive_aggressive_model.pkl
 └── hog_scaler.pkl
+## Live Demo
+
+Try the deployed application:
+
+[Launch Multi-Cancer Image Classification](https://multi-cancer-image-classification-ftxn5paesxeagev5cacck2.streamlit.app/)
