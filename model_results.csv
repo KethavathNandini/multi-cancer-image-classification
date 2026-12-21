@@ -1,0 +1,5 @@
+Model,Accuracy (%),Dataset
+Passive Aggressive,81.28,Validation
+Ridge Classifier,71.67,Validation
+Nearest Centroid,76.6,Validation
+Passive Aggressive (Final Test),84.73,Test
